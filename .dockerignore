@@ -1,0 +1,19 @@
+# 依赖与构建缓存
+node_modules
+.next
+.git
+coverage
+
+# 绝对禁止把本地密钥与数据库打进镜像
+.env
+.env.*
+!.env.example
+.alipay-sandbox.json
+*.pem
+*.key
+
+# 本地数据库与日志
+data
+*.sqlite
+*.sqlite-*
+*.log

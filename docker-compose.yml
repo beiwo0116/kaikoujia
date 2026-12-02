@@ -1,0 +1,13 @@
+services:
+  kaikoujia:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - DATA_DIR=/app/data
+      - PORT=3000
+    volumes:
+      - ./data:/app/data
